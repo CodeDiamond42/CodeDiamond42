@@ -31,7 +31,7 @@
 ### 📈 Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=CodeDiamond42&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeDiamond42&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" />
 </p>
 
 <p align="center">
